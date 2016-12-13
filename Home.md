@@ -7,3 +7,4 @@ Currently Supported:
 * Blender Render
 * Mitsuba Render
 * Animation Nodes
+* Sverchok
