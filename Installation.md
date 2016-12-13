@@ -1,1 +1,10 @@
-To install, download the most recent release or download a .zip of the project. Once downloaded, extract the file, then open Blender. Go to `User Preferences > Add-ons > Install From File`, then navigate to the download location, select `io_node.py` and click `Install From File`. Once it is installed, activate it and everything is ready to go!
+### To install:
+* Download Latest Release
+* Unzip Folder
+* Open Blender
+* `User Preferences > Add-ons > Install From File`
+* Navigate to un-zipped folder and select `io_node.py`
+* Click `Install From File`
+* Activate Add-on
+
+The add-on will be found in the UI/Properties (<kbd>N</kbd>) side-bar in the Node Editor
