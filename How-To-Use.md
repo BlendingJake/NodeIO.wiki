@@ -4,13 +4,17 @@ Using this add-on is very simple! The first thing to do is open `Node Editor > P
 * `Image/Export`
 
 ### If Import:
-* `Import Type` -> (Single, Multiple): Whether to just import the file selected in `Import Path`, or import all `.bnodes` files in `Import Path` directory.
+* `Import Type` -> (`File`, `Folder`):
+ * `File`: Imports just file at `Import Path` unless it is `.zip` file, in which case, the zipped folder is extracted and all files within it are imported.
+ * `Folder`: Import all files within the folder at `Import Path`
 * `Add Node Tree To Object?`: Only done if applicable, like if file being imported is a material file
 * `Import Path`
 * `Import Node Tree`: Loads node tree in from `.bnodes` file selected in `Import Path`
 
 ### If Export:
-* `Dependency Paths` -> (Absolute Paths, Relative Paths): This determines how file dependencies like images are handled. If `Absolute Paths`, then the only thing stored in the output file will be the file path of the image/dependency. If `Relative Paths`, then the image or dependency will be copied into a folder with the output file.
+* `Dependency Paths` -> (`Absolute Paths`, `Relative Paths`): 
+ * `Absolute Paths`: The file path that is stored is specific to your computer, meaning, the file cannot be imported elsewhere unless the dependencies are located at the exact same file paths.
+ * `Relative Paths`: Any dependencies are automatically copied to a new folder with the `.bnodes` file. Any references within the `.bnodes` file are set to use the copy in the new folder, meaning that a material with images can be packed together and shared easily.
 * `Compress Folder?`: Only applicable if `Relative Paths` is picked. Folder with output file and any dependencies is compressed into a `.zip` file.
 * `Export Path`
 * `Export Node Tree`: Exports active node tree in Node Editor to `.bnodes` file
